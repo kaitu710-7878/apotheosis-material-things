@@ -2,5 +2,16 @@
   "config.apotheosis_material_things.enable_common_material_drop": "コモンマテリアルのドロップを有効化",
   "config.apotheosis_material_things.drop_chance": "基本ドロップ確率",
   "config.apotheosis_material_things.looting_bonus_per_level": "ドロップ増加レベルごとの加算確率",
-  "config.apotheosis_material_things.require_player_kill": "プレイヤーによる討伐を必須にする"
+  "config.apotheosis_material_things.require_player_kill": "プレイヤーによる討伐を必須にする",
+  "config.apotheosis_material_things.high_hp_drops_hostile_only": "高HPドロップを敵モブのみに限定",
+  "config.apotheosis_material_things.high_hp_drops_require_player_kill": "高HPドロップにプレイヤー討伐を必須にする",
+  "config.apotheosis_material_things.enable_high_hp_gem_drop": "高HPモブからのランダムジェムドロップを有効化",
+  "config.apotheosis_material_things.gem_min_max_health": "ジェムドロップに必要な最低最大HP",
+  "config.apotheosis_material_things.gem_base_chance": "ジェムの基本ドロップ確率",
+  "config.apotheosis_material_things.gem_health_step": "ジェム確率上昇に必要なHP増加量",
+  "config.apotheosis_material_things.gem_chance_per_step": "HPステップごとのジェム確率加算量",
+  "config.apotheosis_material_things.gem_max_chance": "ジェムドロップ確率の上限",
+  "config.apotheosis_material_things.enable_high_hp_material_drop": "最大HP連動レアリティマテリアルドロップを有効化",
+  "config.apotheosis_material_things.high_hp_material_drop_chance": "最大HP連動マテリアルのドロップ確率",
+  "config.apotheosis_material_things.high_hp_material_health_step": "レアリティ上昇ごとの最大HPステップ"
 }

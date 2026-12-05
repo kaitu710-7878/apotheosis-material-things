@@ -1,5 +1,19 @@
 # Changelog / 変更履歴
 
+## [1.1.0-beta] - 2026-12-05
+
+### English
+- Added `HighHealthMobDropHandler` (`LivingDropsEvent`) for mobs with high max health:
+  - **Random Gem Drops:** Hostile mobs with max health >= 50 drop a random gem (rarity selected randomly across all registered tiers including Apotheotic Additions) at 1% base chance, +1% per additional 100 max health.
+  - **Health-Scaled Rarity Material Drops:** Separate from the loot-table common material drop, hostile mobs have a flat 1% chance to drop a rarity material scaled by max health (`<100` = Common, `100+` = Uncommon, +1 tier per 100 max health up to Ancient / Esoteric).
+- Added corresponding configuration options under `[high_hp_mob_drops]` in `apotheosis_material_things-common.toml`, plus bilingual localization and documentation (`CONFIG.md`, `README.md`).
+
+### 日本語
+- 高最大HPモブ向けの追加ドロップ処理 `HighHealthMobDropHandler`（`LivingDropsEvent`）を追加:
+  - **ランダムジェムドロップ:** 最大HP 50以上の敵モブから、基本 1%（最大HPが100増えるごとに +1%）の確率でランダムな種類のジェムをドロップ（レアリティは Apotheotic Additions を含む全登録レアリティからランダム）。
+  - **最大HP連動レアリティマテリアルドロップ:** ルートテーブルのコモンドロップとは別枠で、一律 1% の確率で最大HPに応じたレアリティマテリアルをドロップ（100未満=コモン、100以上=アンコモン、以降100ごとに上昇し Ancient / Esoteric まで対応）。
+- `apotheosis_material_things-common.toml` の `[high_hp_mob_drops]` セクションに各種設定項目を追加し、日英言語ファイルおよびドキュメント（`CONFIG.md`、`README.md`）を更新。
+
 ## [1.0.2-beta] - 2026-11-19
 
 ### English

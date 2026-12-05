@@ -2,5 +2,16 @@
   "config.apotheosis_material_things.enable_common_material_drop": "Enable Common Material Drops",
   "config.apotheosis_material_things.drop_chance": "Base Drop Chance",
   "config.apotheosis_material_things.looting_bonus_per_level": "Looting Bonus Per Level",
-  "config.apotheosis_material_things.require_player_kill": "Require Player Kill"
+  "config.apotheosis_material_things.require_player_kill": "Require Player Kill",
+  "config.apotheosis_material_things.high_hp_drops_hostile_only": "Hostile Mobs Only (High-HP Drops)",
+  "config.apotheosis_material_things.high_hp_drops_require_player_kill": "Require Player Kill (High-HP Drops)",
+  "config.apotheosis_material_things.enable_high_hp_gem_drop": "Enable High-HP Random Gem Drops",
+  "config.apotheosis_material_things.gem_min_max_health": "Minimum Max Health for Gem Drops",
+  "config.apotheosis_material_things.gem_base_chance": "Gem Base Drop Chance",
+  "config.apotheosis_material_things.gem_health_step": "Gem Health Step",
+  "config.apotheosis_material_things.gem_chance_per_step": "Gem Chance Bonus Per Step",
+  "config.apotheosis_material_things.gem_max_chance": "Gem Maximum Drop Chance",
+  "config.apotheosis_material_things.enable_high_hp_material_drop": "Enable High-HP Scaled Material Drops",
+  "config.apotheosis_material_things.high_hp_material_drop_chance": "Scaled Material Drop Chance",
+  "config.apotheosis_material_things.high_hp_material_health_step": "Scaled Material Health Step"
 }

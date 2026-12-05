@@ -35,6 +35,14 @@
      - Center: **Ancient Reforging Table** (`ancientreforging:ancient_reforging_table`) ×1
      - Bottom row: **Echo Shard** (`minecraft:echo_shard`) ×3
 
+4. **High-HP Mob Random Gem Drops (`LivingDropsEvent`)**
+   - Hostile mobs with **max health >= 50** have a **1%** base chance to drop a random Apotheosis gem, increasing by **+1% for every 100 additional max health** (configurable).
+   - Both gem type and rarity are chosen randomly across all registered rarities, including **Apotheotic Additions** tiers (Artifact, Heirloom, Esoteric) when installed.
+
+5. **High-HP Mob Health-Scaled Rarity Material Drops (`LivingDropsEvent`)**
+   - Separate from the loot-table common material drop, hostile mobs have a flat **1%** chance (configurable) to drop a rarity material scaled by their max health:
+     - `< 100` max health: Common → `100+`: Uncommon → `+1` tier per `100` max health, scaling up to Ancient (and Artifact / Heirloom / Esoteric when **Apotheotic Additions** is installed).
+
 ### Installation
 
 1. Install **Minecraft 1.20.1** with **Minecraft Forge 47.4.0+**.
@@ -78,6 +86,14 @@ Licensed under **GPL-3.0-or-later**. See [LICENSE](LICENSE) for details.
      - 上段中央・中段左・中段右：エソテリックマテリアル (`apotheotic_additions:esoteric_material`) ×3
      - 中央：エンシェントリフォージングテーブル (`ancientreforging:ancient_reforging_table`) ×1
      - 下段一列：残響の欠片 (`minecraft:echo_shard`) ×3
+
+4. **高HPモブからのランダムジェムドロップ（`LivingDropsEvent`）**
+   - **最大HP 50以上** の敵モブを倒した際、**1%** の確率でランダムな種類のジェムをドロップします。最大HPが **100増えるごとにドロップ確率が +1%** 上昇します（設定変更可能）。
+   - レアリティは **Apotheotic Additions** のもの（Artifact / Heirloom / Esoteric）を含め、登録されている全レアリティからランダムに決定されます。
+
+5. **高HPモブからの最大HP連動レアリティマテリアルドロップ（`LivingDropsEvent`）**
+   - ルートテーブルによるコモンマテリアルドロップとは別枠で、一律 **1%**（設定変更可能）の確率で最大HPに応じたレアリティマテリアルをドロップします：
+     - 最大HP `100` 未満：コモン → `100` 以上：アンコモン → 以降 `100` 増えるごとに1段階ずつ上昇し、エンシェント（**Apotheotic Additions** 導入時は Artifact / Heirloom / Esoteric まで）に対応します。
 
 ### 導入手順
 
